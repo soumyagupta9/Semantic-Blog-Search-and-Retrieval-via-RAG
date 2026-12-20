@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.db
+*.index
+*.faiss
+*.pkl
+*.json
+!data/sample.json
+*.tmp
+indexes/
+.search/

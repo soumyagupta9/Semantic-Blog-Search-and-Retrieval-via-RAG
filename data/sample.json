@@ -1,0 +1,30 @@
+[
+  {
+    "query": "Reinforcement Learning from AI Feedback (RLAIF) production guide",
+    "title": "How Reinforcement Learning from AI Feedback works",
+    "url": "https://assemblyai.com/blog/how-reinforcement-learning-from-ai-feedback-works",
+    "content": "AI feedback can provide preference labels for reinforcement learning.",
+    "rank": 1
+  },
+  {
+    "query": "Reinforcement Learning from AI Feedback (RLAIF) production guide",
+    "title": "Reinforcement learning from AI feedback (RLAIF): Complete overview | SuperAnnotate",
+    "url": "https://www.superannotate.com/blog/reinforcement-learning-from-ai-feedback-rlaif",
+    "content": "RLAIF uses a model to compare candidate answers.",
+    "rank": 2
+  },
+  {
+    "query": "Reinforcement Learning from AI Feedback (RLAIF) production guide",
+    "title": "Fine-tune large language models with reinforcement learning from human or AI feedback | Artificial Intelligence",
+    "url": "https://aws.amazon.com/blogs/machine-learning/fine-tune-large-language-models-with-reinforcement-learning-from-human-or-ai-feedback/",
+    "content": "Language models can be fine-tuned with feedback from humans or AI.",
+    "rank": 3
+  },
+  {
+    "query": "Reinforcement Learning from AI Feedback (RLAIF) production guide",
+    "title": "RLHF and alternatives: RLAIF",
+    "url": "https://argilla.io/blog/mantisnlp-rlhf-part-4/",
+    "content": "AI feedback is one alternative to human preference annotation.",
+    "rank": 4
+  }
+]

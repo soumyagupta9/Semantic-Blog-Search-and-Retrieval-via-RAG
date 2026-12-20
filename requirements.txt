@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+nltk
+langdetect
+python-dotenv
+tqdm
