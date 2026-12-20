@@ -24,10 +24,3 @@ Copy .env.example to .env and set SERPER_API. Review the query list and
 publisher access policies before running `py -3.11 src/scraper.py`. The
 legacy script makes many requests, may consume paid API credits, downloads
 NLTK resources and writes scraped_blogs_5.json. Start with a small query list.
-
-## Credits
-
-The original Serper scraper and sample metadata are adapted from
-[Anirudha Thakur’s Blogger Engine](https://github.com/anirudha125/Blogger-Engine/tree/d5101c63957679d02f184cb83436d43bd9a71259).
-The upstream MIT license is included. Publisher content remains subject
-to its respective terms. Retrieval and generation are planned for later commits.
