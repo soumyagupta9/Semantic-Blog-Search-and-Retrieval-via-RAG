@@ -1,26 +1,32 @@
 # Semantic Blog Search and Retrieval via RAG
 
-Phase 1 collects and cleans technical blog posts for a search engine.
-The historical collection contains 8,925 records from 8,242 unique URLs.
-See [dataset notes](data/README.md) for provenance and the data format.
+This project collects technical blog posts and cleans them for search.
+The [full dataset](data/README.md) contains 8,925 posts from 8,242 unique URLs.
 
-## Try it with Python 3.11 on Windows
+## Try the sample
+
+Run this command from the project folder with Python 3.11 on Windows.
+It works offline and needs no extra packages.
 
     py -3.11 -m src.preprocess
+
+The script removes extra spaces and keeps the first usable post for each URL.
+It saves the result in `data/sample.clean.json`.
+
+## Collect recent posts
+
     py -3.11 -m src.collect
     py -3.11 -m src.preprocess data/blogs.json
 
-The first command runs offline on four sample records. The second reads
-RSS and Atom feeds from Go, Rust, PyTorch and AWS using the standard library.
-It checks robots.txt, spaces requests, skips short articles and saves progress
-after each feed. Subsequent runs skip known URLs and identical article bodies.
-The last command normalizes whitespace and keeps the first usable record per
-trimmed URL. Cleaned files use the suffix .clean.json.
+The first command reads public feeds from Go, Rust, PyTorch and AWS.
+It saves posts in `data/blogs.json` and skips URLs and text it has already saved.
+The second command writes the cleaned posts to `data/blogs.clean.json`.
 
-## Optional Serper scraper
+## Find posts with Serper (optional)
 
-Install dependencies with `py -3.11 -m pip install -r requirements.txt`.
-Copy .env.example to .env and set SERPER_API. Review the query list and
-publisher access policies before running `py -3.11 src/scraper.py`. The
-legacy script makes many requests, may consume paid API credits, downloads
-NLTK resources and writes scraped_blogs_5.json. Start with a small query list.
+This option uses a Serper API key and may cost money.
+
+1. Run `py -3.11 -m pip install -r requirements.txt`.
+2. Copy `.env.example` to `.env` and set `SERPER_API` to your key.
+3. Choose a few queries in `src/scraper.py` and check each site's scraping rules.
+4. Run `py -3.11 src/scraper.py`. The script downloads NLTK data and saves posts in `scraped_blogs_5.json`.
