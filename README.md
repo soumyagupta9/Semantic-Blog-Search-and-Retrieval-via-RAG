@@ -22,6 +22,18 @@ The first command reads public feeds from Go, Rust, PyTorch and AWS.
 It saves posts in `data/blogs.json` and skips URLs and text it has already saved.
 The second command writes the cleaned posts to `data/blogs.clean.json`.
 
+## Prepare passages on Kaggle
+
+Import [the data preparation notebook](notebooks/01_data_preparation.ipynb)
+into a private Kaggle notebook. Attach the original JSON as a private input.
+Use CPU and enable Internet for the MiniLM tokenizer. Run all cells and save
+a private version with outputs. The resulting `blogs.db` contains the full
+articles and overlapping passages. Keep it private.
+
+The notebook checks the original file checksum. It needs the full dataset.
+To try the splitter locally, install the requirements and run
+`py -3.11 -m unittest discover -s tests`. The first run downloads the tokenizer.
+
 ## Find posts with Serper (optional)
 
 This option uses a Serper API key and may cost money.

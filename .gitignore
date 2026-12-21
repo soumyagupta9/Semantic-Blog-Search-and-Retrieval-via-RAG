@@ -14,3 +14,8 @@ __pycache__/
 *.tmp
 indexes/
 .search/
+
+.ipynb_checkpoints/
+*.db-journal
+*.db-wal
+*.db-shm
