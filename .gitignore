@@ -19,3 +19,9 @@ indexes/
 *.db-journal
 *.db-wal
 *.db-shm
+
+/evaluation/seeds.json
+review.csv
+reference_draft.json
+/evaluation/review*.csv
+/evaluation/private/
